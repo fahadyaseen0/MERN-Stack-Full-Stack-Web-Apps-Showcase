@@ -4,10 +4,10 @@
   "version": "1.0.0",
   "type": "module",
   "scripts": {
-    "dev": "vite",
-    "build": "vite build",
+    "dev": "node init && vite",
+    "build": "node init && vite build",
     "preview": "vite preview",
-    "start": "concurrently \"npm run dev\" \"npm --prefix server start\""
+    "start": "node init && concurrently \"npm run dev\" \"npm --prefix server start\""
   },
   "dependencies": {
     "@emotion/react": "^11.14.0",
